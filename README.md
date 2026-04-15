@@ -77,4 +77,4 @@ Expected response (`200 OK`):
 
 Replace this with your deployed API URL:
 
-`https://your-live-api-url-here`
+`https://stage-one-devops.duckdns.org`
